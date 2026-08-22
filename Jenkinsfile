@@ -20,7 +20,9 @@ pipeline {
 
         stage('Test') {
             steps {
-                sh 'python3 -m pytest'
+               sh '''
+                    venv/bin/python -m pytest
+                '''
             }
         }
     }
